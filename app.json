@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "OneMoreOrder",
+    "slug": "warung-senja",
+    "version": "1.0.0",
+    "orientation": "landscape",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#1d1826",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1d1826"
+    },
+    "android": {
+      "package": "com.evarick.warungsenja",
+      "backgroundColor": "#1d1826",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1d1826"
+      }
+    },
+    "plugins": [
+      "expo-navigation-bar"
+    ],
+    "scheme": "warungsenja",
+    "extra": {
+      "expo-navigation-bar": {},
+      "eas": {
+        "projectId": "9faf278b-de60-45cd-abc9-90f07f95d6a5"
+      }
+    }
+  }
+}

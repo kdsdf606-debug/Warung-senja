@@ -1,0 +1,20 @@
+{
+  "name": "warung-senja",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "build:html": "node scripts/make-html.js",
+    "apk": "npm run build:html && eas build -p android --profile preview",
+    "web": "python dev-server.py"
+  },
+  "dependencies": {
+    "expo": "~51.0.0",
+    "expo-file-system": "~17.0.1",
+    "expo-navigation-bar": "~3.0.7",
+    "expo-status-bar": "~1.12.1",
+    "react": "18.2.0",
+    "react-native": "0.74.5",
+    "react-native-webview": "13.8.6"
+  }
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Warung Senja</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #1d1826; }
+  body { display: flex; align-items: center; justify-content: center; overflow: hidden; }
+  canvas { display: block; image-rendering: pixelated; touch-action: none; user-select: none; }
+</style>
+</head>
+<body>
+<canvas id="game" width="640" height="360"></canvas>
+<script>
+  // Selalu muat versi terbaru agar perubahan tidak tertahan cache browser.
+  const stamp = Date.now();
+  for (const name of ["persist","lang","lang-en","lang-fil","lang-ms","fire-sound","radio-songs","area-music","sound-bank","sound-v8","sound-v8-ambience","sound-v8-sfx","sound-levels","audio","scene","kantor","toko","laundry","warung1","warung2","kosfasad","perpus","apotek","shop","world","kain-meja","kitchen-art","right-art","cook","knives","ambient","ingredients","spices","fridge","freezer","storage","seeds","tipjar","krupuk","deskclock","poster","decor","chatter","chatter-lines","chatter-pairs","chatter-more","cooking","recipes","customers","npc-art","event","event-raka","event-blackout","event-blackout-eps","event-wulan","event-meal","event-meal2","event-meal3","event-cerita","event-cerita2","kasir","market","kos","library","koperasi","bus","desa","areatalk","sardi","kebun","pasar","pelabuhan","alat","perabot","bibit","pemancing","mancing","streetlife","menu","visitors","kisah","main"]) {
+    const script = document.createElement('script');
+    script.src = 'src/' + name + '.js?v=' + stamp;
+    script.async = false;
+    document.body.appendChild(script);
+  }
+</script>
+</body>
+</html>
